@@ -8,7 +8,7 @@ Welcome to the MoShade Automator wiki!
 
 MoShade Automator is free GUI software (GPLv2+ open-source licensed) for creating and automating the execution of batch files for MoShade.
 
-MoShade is free software (written in C++) for computing average cross sections of 3D shapes based on stereolithography .stl or composite .gm files. MoShade was written by E. Béchet. The code and the release are accessible [here](https://cadxfem.org/svn/cadxfem/moshade/) and [here](https://cadxfem.org/svn/cadxfem/nutil/)
+MoShade is free software (written in C++) for computing average cross sections of 3D shapes based on stereolithography .stl or composite .gm files. MoShade was written by E. Béchet. The code and the release are accessible [here](https://cadxfem.org/svn/cadxfem/moshade/) and [here](https://cadxfem.org/svn/cadxfem/nutil/).
 
 https://cadxfem.org/svn/cadxfem/moshade/
 
