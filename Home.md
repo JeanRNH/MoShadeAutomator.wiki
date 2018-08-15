@@ -14,7 +14,7 @@ https://cadxfem.org/svn/cadxfem/moshade/
 
 https://cadxfem.org/svn/cadxfem/nutil/
 
-The release is also available here.
+The release is also available [here](https://github.com/JeanRNH/MoShade/releases).
 
 MoShade and MoShade Automator are coded as cross-platform software (.exe for Windows 64-bit and a Unix executable file). MoShade Automator was written in Lazarus (Free Pascal) with graphical user interface.
 
